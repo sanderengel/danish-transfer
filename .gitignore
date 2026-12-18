@@ -1,0 +1,16 @@
+# MASSIVE data (downloaded automatically by the notebook)
+results/massive_all.csv
+results/massive_subset.csv
+massive.tar.gz
+massive/
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS and editors
+.DS_Store
+.vscode/
+.idea/
