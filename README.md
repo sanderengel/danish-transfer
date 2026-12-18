@@ -14,7 +14,8 @@ Code and results for our Advanced Natural Language Processing exam project at th
 notebooks/
   intent_transfer.ipynb   intent detection: training, distances, analysis, continued fine-tuning
   slot_filling.ipynb      slot filling: training and analysis
-results/                  CSV outputs of both notebooks (the notebooks read and write here)
+  failed_runs.ipynb       investigate failed runs
+results/                  CSV outputs of all notebooks (the notebooks read and write here)
   figures/                figures as PDF and PNG
 data/                     MASSIVE (downloaded on first run, not committed)
 ```
@@ -46,7 +47,7 @@ On Colab, the notebooks mount Google Drive and use `MyDrive/danish_transfer/` in
 | Table 2 (intent) | intent, 12 | `correlations.csv`, `correlations_partial.csv` |
 | Table 2 (slot) | slot, 9 | |
 | Table 3 | intent, 13 | `fewshot_results.csv` |
-| Table 4 | intent, 9 | `results.csv` |
+| Table 4 | intent, 9; failed_runs | `results.csv`, `stability_runs.csv` |
 | Table 5 | intent, 12; slot, 9 | `correlations.csv` |
 | Table 6 | slot, 8 | `slot_summary.csv` |
 | Figure 1 | intent, 12 | `figures/fig2a_lexical_vs_accuracy.pdf` |
